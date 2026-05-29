@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Preflight Auditor"
+  short_description: "Pre-run audits for Agent flows"
+  default_prompt: "Use $agent-preflight-auditor to audit this Agent before running it and simulate its runtime decision flow."
